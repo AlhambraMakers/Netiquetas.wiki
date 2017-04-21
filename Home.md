@@ -1,4 +1,4 @@
-#1.  ¿Qué son las Netiquetas o Netiquette? 
+# ¿Qué son las Netiquetas o Netiquette? 
 
 
 
