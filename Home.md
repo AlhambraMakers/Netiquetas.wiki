@@ -7,9 +7,9 @@ Son un conjunto de normas de comportamiento dentro de internet. En concreto esta
 # Tengo que saber
 ## ¿Cómo empiezo?
 Es muy recomendable que tu primer correo a la lista sea un correo en el que te presentes, de forma que cualquiera pueda saber quien eres leyendo tu primer correo en el archivo de la lista. Hay alguna información que es interesante que ese correo contenga:
-* * Tu nombre; o si lo prefieres, tu apodo.
-* * Es recomendable que digas que temas prefieres y de cuales puedes resolver dudas. 
-* * Si tienes intención de ponerte a construir algo, dí que vas a construir y, si ya has decidido que nombre ponerle, también puedes decirlo.
+* Tu nombre; o si lo prefieres, tu apodo.
+* Es recomendable que digas que temas prefieres y de cuales puedes resolver dudas. 
+* Si tienes intención de ponerte a construir algo, dí que vas a construir y, si ya has decidido que nombre ponerle, también puedes decirlo.
 
 ## ¿Hay que ser formal al escribir?
 No hace falta, estamos entre amigos, no es una carta al Presidente. Se cortés, escribe bien. Saludar y despedirte en los correos puede ser conveniente al comenzar y dar por finalizada una conversación o hilo, en medio quizá sea innecesario. Escribe en minúsculas y trata de evitar faltas de ortografía o escribir con demasiadas abreviaturas.
