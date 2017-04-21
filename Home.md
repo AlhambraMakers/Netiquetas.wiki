@@ -54,7 +54,7 @@ Si vas a contestar en privado a uno de los participantes en la lista, asegúrate
 ## ## ¿Y si alguien no cumple las normas?
 Invita a los usuarios a seguir la netiquetas enlazándoles a esta página o recordándoles las buenas formas que no ponen en práctica.
 
-# # <a name="Etiquetas"></a>
+# # Etiquetas <a name="Etiquetas"></a>
 
 [PRESENTACION]
 Para darse a conocer los nuevos participantes en la lista.
