@@ -23,7 +23,7 @@ Evita escribir temas que contengan toda la información en el asunto. El desarro
 
 Es bueno usar etiquetas al estilo de las que puedes ver al final de la página.
 
-Y donde dice «****Es bueno usar etiquetas****» léase «****No es que sea obligatorio...****, pero ****HAY**** que usar [etiquetas](# # Etiquetas).
+Y donde dice «****Es bueno usar etiquetas****» léase «****No es que sea obligatorio...****, pero ****HAY**** que usar [etiquetas](#Etiquetas).
 
 ... Y no pasa nada si se te olvida ponerla, pero son muy útiles para que todo esté bien organizado.
 
