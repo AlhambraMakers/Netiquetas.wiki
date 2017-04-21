@@ -1,9 +1,4 @@
-**TOC**
-1. [¿Qué son las Netiquetas o Netiquette?](1. ¿Qué son las Netiquetas o Netiquette?)
-
-***
-
-1. ¿Qué son las Netiquetas o Netiquette? <a name="¿Qué son las Netiquetas o Netiquette?"></a>
+# ¿Qué son las Netiquetas o Netiquette? 
 
 ***
 
